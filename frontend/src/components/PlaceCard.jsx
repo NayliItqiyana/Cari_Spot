@@ -10,14 +10,17 @@ export default function PlaceCard({ place }) {
         <CrowdBadge value={place.crowd_level} />
       </div>
 
+      
       <h3>{place.place_name}</h3>
       <p className="muted"><MapPin size={15} /> {place.address}</p>
 
+      
       <div className="status-row">
         <span><Users size={15} /> {place.jumlah_pelapor ? `${place.jumlah_pelapor} pelapor` : "Belum ada status"}</span>
         <SocketBadge value={place.socket_available} />
       </div>
 
+      
       <div className="status-row">
         <span><Wifi size={15} /> WiFi</span>
         <WifiBadge value={place.wifi_speed} mbps={place.average_wifi_mbps} />
