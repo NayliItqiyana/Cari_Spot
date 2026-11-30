@@ -299,15 +299,17 @@ Dalam proses pengembangan Cari Spot, terdapat beberapa hal yang dipelajari, anta
 - Melakukan pengujian API dan transaksi database.
 - Mengelola project menggunakan Git dan GitHub.
 
+
 ## 15. Penggunaan AI
 
-AI digunakan sebagai alat bantu selama proses pengerjaan project, seperti:
+Dalam proses pengerjaan project Cari Spot, kami menggunakan **ChatGPT** sebagai alat bantu untuk:
 - Membantu memahami konsep dan kode program.
-- Membantu mencari penyebab dan solusi error.
-- Memberikan referensi dalam proses pengembangan.
-- Membantu menyusun dan merapikan dokumentasi.
+- Membantu mencari penyebab dan solusi ketika terjadi error.
+- Memberikan saran dalam proses pengembangan aplikasi.
+- Membantu menyusun dan merapikan dokumentasi project.
 
-Setiap hasil yang diperoleh tetap diperiksa, dipahami, dan disesuaikan kembali dengan kebutuhan project.
+Penggunaan ChatGPT hanya sebagai alat bantu. Setiap hasil yang diberikan tetap diperiksa, dipahami, dan disesuaikan kembali dengan kebutuhan project.
+
 
 ## 16. Live Demo
 
