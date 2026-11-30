@@ -17,6 +17,8 @@ export default function CafeBackground() {
       <div className="steam steam-two"><i /></div>
       <div className="steam steam-three"><i /></div>
 
+      
+
       <div className="plant">
         <span className="leaf leaf-one" />
         <span className="leaf leaf-two" />
